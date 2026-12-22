@@ -4,7 +4,7 @@ Securade.ai HUB  is a generative AI based edge platform for computer vision that
 It uses natural language text and generative AI to automatically train and fine-tune state-of-the-art computer vision models on the edge. This eliminates costly data labelling and annotations work typically required in training new models. Thus, enabling us to deploy a custom accurate model per camera feed.
 
 <div align="center">
-  <img src="https://securade.ai/assets/images/blog/securade.ai-edge-app-screenshot.jpeg" alt="Securade.ai HUB" width="600"/>
+  <img src="https://securadeai.com/assets/images/blog/securade.ai-edge-app-screenshot.jpeg" alt="Securade.ai HUB" width="600"/>
   <br />
   <br />
   <a href="https://securade.streamlit.app/"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Streamlit App"/></a>
@@ -136,10 +136,6 @@ For detailed documentation on creating plugins, including examples and best prac
 ## License
 
 Securade.ai HUB is open-source and available under the GNU AGPL license. You can freely use it on your own edge devices or servers.
-If you are looking to bundle it and distribute to others, you will need a commercial license. 
-
-You can get the [Securade.ai Commercial License](https://securade.ai/subscribe) for a nominal fees of 99 SGD per month. 
-Securade.ai is a tech4good venture and the commercial license allows you to deploy the HUB on an unlimited number of devices and servers.
 
 ## Partners and Customers
 
@@ -185,9 +181,9 @@ Securade.ai is a tech4good venture and the commercial license allows you to depl
 
 - [HUB Wiki](https://github.com/securade/hub/wiki)
 - [Deep Dive Demos](https://www.youtube.com/playlist?list=PLphF_n2JfD10TEjFfKwQPBCdA47lyv7ae)
-- [White Paper on Generative AI-Based Video Analytics](https://securade.ai/assets/pdfs/Securade.ai-Generative-AI-Video-Analytics-Whitepaper.pdf)
-- [Solution Deck](https://securade.ai/assets/pdfs/Securade.ai-Solution-Overview.pdf)
-- [Customer Case Study](https://securade.ai/assets/pdfs/Vestar-Iron-Works-Pte-Ltd-Case-Study.pdf)
-- [Safety Copilot for Worker Safety](https://securade.ai/safety-copilot.html)
-- [White Paper on Safey Copilot](https://securade.ai/assets/pdfs/Securade.ai-Safety-Copilot-Whitepaper.pdf)
-- [More Resources](https://securade.ai/resources.html)
+- [White Paper on Generative AI-Based Video Analytics](https://securadeai.com/assets/pdfs/Securade.ai-Generative-AI-Video-Analytics-Whitepaper.pdf)
+- [Solution Deck](https://securadeai.com/assets/pdfs/Securade.ai-Solution-Overview.pdf)
+- [Customer Case Study](https://securadeai.com/assets/pdfs/Vestar-Iron-Works-Pte-Ltd-Case-Study.pdf)
+- [Safety Copilot for Worker Safety](https://securadeai.com/safety-copilot.html)
+- [White Paper on Safey Copilot](https://securadeai.com/assets/pdfs/Securade.ai-Safety-Copilot-Whitepaper.pdf)
+- [More Resources](https://securadeai.com/resources.html)
